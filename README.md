@@ -187,21 +187,21 @@ For over 10 years I've been writing code, organizing events, creating content, c
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                11463 commits       █████████░░░░░░░░░░░░░░░░   35.07 % 
-🌆 Daytime                13661 commits       ██████████░░░░░░░░░░░░░░░   41.80 % 
-🌃 Evening                6954 commits        █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
-🌙 Night                  605 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+🌞 Morning                11701 commits       █████████░░░░░░░░░░░░░░░░   35.09 % 
+🌆 Daytime                13973 commits       ██████████░░░░░░░░░░░░░░░   41.90 % 
+🌃 Evening                7067 commits        █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
+🌙 Night                  606 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   6404 commits        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
-Tuesday                  6765 commits        █████░░░░░░░░░░░░░░░░░░░░   20.70 % 
-Wednesday                6273 commits        █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Thursday                 5231 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
-Friday                   4762 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
-Saturday                 1750 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
-Sunday                   1498 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+Monday                   6531 commits        █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+Tuesday                  6986 commits        █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
+Wednesday                6400 commits        █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Thursday                 5307 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
+Friday                   4852 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+Saturday                 1757 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Sunday                   1514 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
 ```
 
 
@@ -209,33 +209,33 @@ Sunday                   1498 commits        █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 6 hrs 32 mins       ███████████░░░░░░░░░░░░░░   43.08 % 
-TypeScript               6 hrs 23 mins       ███████████░░░░░░░░░░░░░░   42.11 % 
-Other                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
-JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-Text                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
+Markdown                 7 hrs 33 mins       ████████████░░░░░░░░░░░░░   46.55 % 
+TypeScript               6 hrs 23 mins       ██████████░░░░░░░░░░░░░░░   39.36 % 
+Other                    43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
+Text                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 50 mins (97.77%)
+⏱ AI Coding Time: 15 hrs 53 mins (97.91%)
 
-✍️ 12,842 lines written by AI, 16 lines written by hand (99.88% AI-written)
+✍️ 12,883 lines written by AI, 16 lines written by hand (99.88% AI-written)
 
-🔤 14,967,420 Input Tokens, 1,626,040 Output Tokens
+🔤 16,014,536 Input Tokens, 1,677,056 Output Tokens
 
-💵 $265.92 Estimated AI Cost This Week
+💵 $276.86 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 330 AI Prompts
+🧠 39 AI Sessions, 357 AI Prompts
 
-Opus                     13,516 lines        ████████████████████████░   96.72 % 
-Fable                    459 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Opus                     13,558 lines        ████████████████████████░   96.73 % 
+Fable                    459 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.88% of written lines came from AI
-📚 Verbose Prompter — average 2,416 characters per prompt
+📚 Verbose Prompter — average 2,265 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.14% of changed lines were hand-edited
 ```
@@ -253,6 +253,6 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 00:50:36 UTC
+ Last Updated on 01/12/2026 01:00:42 UTC
 <!--END_SECTION:waka-->
 
