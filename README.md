@@ -180,9 +180,9 @@ For over 10 years I've been writing code, organizing events, creating content, c
 ### `> stats`
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C061%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C065%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-757%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-762%20hrs%2044%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -209,35 +209,35 @@ Sunday                   1446 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 7 hrs 8 mins        ██████████████░░░░░░░░░░░   54.77 % 
-TypeScript               3 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   29.82 % 
-Other                    31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-Text                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
-YAML                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+Markdown                 8 hrs 58 mins       ███████████████░░░░░░░░░░   58.93 % 
+TypeScript               3 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
+Other                    31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Text                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+Python                   20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 55 mins (99.15%)
+⏱ AI Coding Time: 15 hrs 1 min (98.67%)
 
-✍️ 5,711 lines written by AI, 26 lines written by hand (99.55% AI-written)
+✍️ 8,036 lines written by AI, 27 lines written by hand (99.67% AI-written)
 
-🔤 15,212,248 Input Tokens, 1,888,286 Output Tokens
+🔤 21,387,701 Input Tokens, 2,693,607 Output Tokens
 
-💵 $273.57 Estimated AI Cost This Week
+💵 $365.12 Estimated AI Cost This Week
 
-🧠 39 AI Sessions, 296 AI Prompts
+🧠 47 AI Sessions, 372 AI Prompts
 
-Opus                     7,919 lines         ████████████████████████░   96.75 % 
-Fable                    266 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     10,210 lines        ████████████████████████░   97.04 % 
+Fable                    266 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+Sonnet                   45 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.55% of written lines came from AI
-📚 Verbose Prompter — average 2,670 characters per prompt
+🤖 AI-Driven — 99.67% of written lines came from AI
+📚 Verbose Prompter — average 2,829 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.33% of changed lines were hand-edited
+🚀 High AI Trust — 0.27% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -253,6 +253,6 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 02:20:29 UTC
+ Last Updated on 07/12/2026 02:18:20 UTC
 <!--END_SECTION:waka-->
 
