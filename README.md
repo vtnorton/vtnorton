@@ -180,9 +180,9 @@ For over 10 years I've been writing code, organizing events, creating content, c
 ### `> stats`
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C112%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C120%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-811%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-820%20hrs%2049%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -209,34 +209,34 @@ Sunday                   1645 commits        █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 19 hrs 59 mins      ██████████████░░░░░░░░░░░   57.95 % 
-TypeScript               6 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
-Other                    2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
-JavaScript               1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-Python                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
+Markdown                 19 hrs 45 mins      ██████████████░░░░░░░░░░░   57.39 % 
+TypeScript               6 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Other                    2 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+Text                     1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Python                   1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 22 mins (99.64%)
+⏱ AI Coding Time: 34 hrs 17 mins (99.63%)
 
-✍️ 44,678 lines written by AI, 1 lines written by hand (100.0% AI-written)
+✍️ 41,521 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 105,593,776 Input Tokens, 9,862,413 Output Tokens
+🔤 101,585,372 Input Tokens, 8,698,505 Output Tokens
 
-💵 $1341.53 Estimated AI Cost This Week
+💵 $1226.63 Estimated AI Cost This Week
 
-🧠 137 AI Sessions, 1273 AI Prompts
+🧠 131 AI Sessions, 1203 AI Prompts
 
-Opus                     44,686 lines        ████████████████████████░   94.15 % 
-Sonnet                   1,904 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-Fable                    871 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+Opus                     41,248 lines        ███████████████████████░░   93.70 % 
+Sonnet                   1,904 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
+Fable                    871 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,071 characters per prompt
+📚 Verbose Prompter — average 2,115 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -254,6 +254,6 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 02:38:45 UTC
+ Last Updated on 21/12/2026 02:48:33 UTC
 <!--END_SECTION:waka-->
 
