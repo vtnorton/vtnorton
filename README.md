@@ -180,28 +180,28 @@ For over 10 years I've been writing code, organizing events, creating content, c
 ### `> stats`
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C146%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C154%20hrs%2028%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-847%20hrs%2045%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-856%20hrs%209%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                11147 commits       ████████░░░░░░░░░░░░░░░░░   33.39 % 
-🌆 Daytime                13583 commits       ██████████░░░░░░░░░░░░░░░   40.68 % 
-🌃 Evening                8010 commits        ██████░░░░░░░░░░░░░░░░░░░   23.99 % 
-🌙 Night                  649 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+🌞 Morning                11147 commits       ████████░░░░░░░░░░░░░░░░░   33.37 % 
+🌆 Daytime                13593 commits       ██████████░░░░░░░░░░░░░░░   40.70 % 
+🌃 Evening                8011 commits        ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
+🌙 Night                  650 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   5739 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+Monday                   5739 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
 Tuesday                  6779 commits        █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
-Wednesday                5809 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
+Wednesday                5809 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
 Thursday                 5229 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-Friday                   5138 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
+Friday                   5138 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
 Saturday                 2744 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Sunday                   1951 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+Sunday                   1963 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 ```
 
 
@@ -209,36 +209,36 @@ Sunday                   1951 commits        █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 21 hrs 10 mins      ███████████████░░░░░░░░░░   58.84 % 
-TypeScript               4 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
-SCSS                     2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-Other                    1 hr 56 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
-Python                   1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+Markdown                 22 hrs 6 mins       ██████████████░░░░░░░░░░░   54.07 % 
+TypeScript               8 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+SCSS                     2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
+Other                    2 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+JavaScript               1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 17 mins (98.02%)
+⏱ AI Coding Time: 40 hrs 8 mins (98.18%)
 
-✍️ 56,940 lines written by AI, 26 lines written by hand (99.95% AI-written)
+✍️ 73,785 lines written by AI, 29 lines written by hand (99.96% AI-written)
 
-🔤 149,324,791 Input Tokens, 11,115,165 Output Tokens
+🔤 168,438,304 Input Tokens, 13,550,709 Output Tokens
 
-💵 $1690.28 Estimated AI Cost This Week
+💵 $1978.17 Estimated AI Cost This Week
 
-🧠 106 AI Sessions, 1647 AI Prompts
+🧠 132 AI Sessions, 1964 AI Prompts
 
-Opus                     57,445 lines        ████████████████████████░   96.56 % 
-Fable                    2,044 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+Opus                     75,544 lines        ████████████████████████░   97.37 % 
+Fable                    2,044 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📚 Verbose Prompter — average 1,822 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 0.16% of changed lines were hand-edited
+🤖 AI-Driven — 99.96% of written lines came from AI
+📚 Verbose Prompter — average 1,700 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 0.14% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -254,6 +254,6 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 02:55:52 UTC
+ Last Updated on 28/12/2026 03:14:18 UTC
 <!--END_SECTION:waka-->
 
